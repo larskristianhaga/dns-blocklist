@@ -1,0 +1,4 @@
+# Title: Haga's domains
+# Description: Cleans up the internet and protects your privacy. Blocks ads, trackers, metrics, telemetry, phishing, malware, scams, fakes, cryptojacking, and other junk.
+#
+
